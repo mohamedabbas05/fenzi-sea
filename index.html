@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenzi's Sea Adventure — The Lost Compass</title>
+<style>
+  :root{
+    --ink:#14283b; --sea:#1f5f86; --deep:#0d3b57; --sand:#fbf3e4;
+    --shell:#f0d9b5; --accent:#e07a3f;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--sand); color:var(--ink);
+    font-family:"Trebuchet MS",Verdana,system-ui,sans-serif; line-height:1.65;
+  }
+  header{
+    background:linear-gradient(180deg,#7fc4e0 0%,#3d8cb4 45%,var(--deep) 100%);
+    color:#fff; text-align:center; padding:64px 20px 90px; position:relative; overflow:hidden;
+  }
+  header h1{
+    margin:0; font-size:clamp(32px,6vw,60px); letter-spacing:.5px;
+    text-shadow:0 3px 0 rgba(0,0,0,.18);
+  }
+  header .sub{
+    margin:8px 0 0; font-size:clamp(20px,3.4vw,32px); font-style:italic; opacity:.95;
+  }
+  header .tag{
+    margin:26px auto 0; display:inline-block; background:rgba(255,255,255,.16);
+    border:2px solid rgba(255,255,255,.5); border-radius:999px;
+    padding:8px 22px; font-size:clamp(15px,2vw,19px); letter-spacing:1px;
+  }
+  .waves{display:block; width:100%; height:70px; margin-top:-70px; position:relative; z-index:2}
+  main{max-width:760px; margin:0 auto; padding:48px 22px 80px}
+  h2{
+    font-size:clamp(21px,3vw,27px); color:var(--sea); margin:44px 0 10px;
+    border-bottom:3px solid var(--shell); padding-bottom:6px;
+  }
+  p{font-size:clamp(16px,2.1vw,19px); margin:12px 0}
+  .lede{font-size:clamp(18px,2.4vw,22px)}
+  ul{padding-left:22px}
+  li{margin:7px 0; font-size:clamp(16px,2.1vw,19px)}
+  .signals{list-style:none; padding:0; display:grid; gap:10px}
+  .signals li{
+    background:#fff; border:2px solid var(--shell); border-left:8px solid var(--accent);
+    border-radius:10px; padding:10px 16px;
+  }
+  .signals b{color:var(--deep); letter-spacing:1px}
+  blockquote{
+    margin:36px 0; background:#fff; border-radius:16px; padding:22px 26px;
+    border:2px dashed var(--shell); font-style:italic; font-size:clamp(17px,2.3vw,21px);
+  }
+  blockquote span{display:block; margin-top:10px; font-style:normal; font-weight:bold; color:var(--sea)}
+  footer{
+    background:var(--deep); color:#cfe6f2; text-align:center; padding:34px 20px;
+    font-size:15px;
+  }
+  footer a{color:#ffd9a8}
+  .note{font-size:15px; color:#4c5f6e}
+</style>
+</head>
+<body>
+<header>
+  <h1>Fenzi's Sea Adventure</h1>
+  <p class="sub">The Lost Compass</p>
+  <p class="tag">Sniff, Seek, Discover!</p>
+</header>
+<svg class="waves" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0,40 C150,80 300,0 450,40 C600,80 750,0 900,40 C1050,80 1150,20 1200,35 L1200,0 L0,0 Z" fill="#0d3b57"/>
+</svg>
+<main>
+  <p class="lede">Fenzi's compass slips out of his paw and disappears into a crack under the sea.
+  Far below the waves, with nothing to point the way home, he has to learn to read the sea itself:
+  five signals that are always there, if you know how to look.</p>
+
+  <h2>What is inside</h2>
+  <ul>
+    <li><b>Ten stations</b> down to the seabed and back up again, two for every signal.</li>
+    <li><b>Colouring pages</b> on every station, drawn in Fenzi's own line.</li>
+    <li><b>Puzzles</b>: mazes, spot the difference, counting, word hunts and connect the dots.</li>
+    <li><b>Ten puzzle pieces</b>, one from each station. Fit them together at the end and a whale appears.</li>
+    <li><b>A signal log</b> to tick off every signal Fenzi learns, and a certificate when he is home.</li>
+  </ul>
+
+  <h2>The five sea signals</h2>
+  <ul class="signals">
+    <li><b>CURRENT</b> — the water pulls one way. Feel it, then let it carry you.</li>
+    <li><b>LIGHT</b> — bright above, dark below. Up is always where the light is.</li>
+    <li><b>RIPPLES</b> — the sand leans with the water. Something moved here.</li>
+    <li><b>BUBBLES</b> — bubbles always rise. Follow them and you follow the way home.</li>
+    <li><b>SOUND</b> — the sea's voice carries. Stop and listen for who is calling.</li>
+  </ul>
+
+  <blockquote>
+    “I lost my compass in the dark water. But the sea kept talking to me the whole time.”
+    <span>— Fenzi</span>
+  </blockquote>
+
+  <h2>For grown-ups</h2>
+  <p>One station at a time works best: read the story, colour the picture, then do the puzzle at the
+  bottom of the page. Answer keys are at the back. Made for ages 5 to 8.</p>
+  <p class="note">Book 3 in the Fenzi Adventures. Book 2 is <a href="https://mohamedabbas05.github.io/fenzi-space/">Fenzi's Space Adventure</a>.</p>
+</main>
+<footer>
+  © 2026 Fenzi Books · Text and illustrations by Fenzi Books
+</footer>
+</body>
+</html>
